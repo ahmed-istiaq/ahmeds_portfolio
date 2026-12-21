@@ -724,7 +724,7 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
 <div class="cx" id="cx" aria-hidden="true"></div><div class="sl" id="sl"></div>
 <header><div class="bar">
  <a class="logo" href="#overview" aria-label="Ahmed Istiaq"><img src="Assets/logo-mark.png" alt="Ahmed Istiaq"></a>
- <nav aria-label="Primary"><a href="https://ahmed-istiaq.github.io/" class="on">Home</a><a href="#identity-matrix">Education</a><a href="https://ahmed-istiaq.github.io/area139/">MediNote</a><a href="#visual-diary">Gallery</a><a href="#connect">Contact</a></nav>
+ <nav aria-label="Primary"><a href="https://ahmed-istiaq.github.io/" class="on">Home</a><a href="#identity-matrix">Education</a><a href="https://ahmed-istiaq.github.io/area139/">MediNote</a><a href="#anatomy-album">Anatomy Album</a><a href="#visual-diary">Gallery</a><a href="#connect">Contact</a></nav>
  <div class="rt"><span class="chip">RpMC-54</span><a class="chip c" href="#connect"><i class="dot"></i>Schedule Call</a><button class="chip c adm" id="admBtn" type="button" aria-haspopup="dialog" aria-label="Admin login"><svg class="a-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="t-out">Admin Login</span><span class="t-in">Admin Panel</span><i class="dot ok"></i></button><button class="hb" id="hb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><i></i><i></i></button></div>
 </div></header>
 <div class="mm" id="mm" aria-hidden="true">
@@ -733,8 +733,9 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
   <a data-m href="https://ahmed-istiaq.github.io/" class="on" style="--i:0"><small>01</small>Home<i>↗</i></a>
   <a data-m href="#identity-matrix" style="--i:1"><small>02</small>Education<i>↗</i></a>
   <a data-m href="https://ahmed-istiaq.github.io/area139/" style="--i:2"><small>03</small>MediNote<i>↗</i></a>
-  <a data-m href="#visual-diary" style="--i:3"><small>04</small>Gallery<i>↗</i></a>
-  <a data-m href="#connect" style="--i:4"><small>05</small>Contact<i>↗</i></a>
+  <a data-m href="#anatomy-album" style="--i:3"><small>04</small>Anatomy Album<i>↗</i></a>
+  <a data-m href="#visual-diary" style="--i:4"><small>05</small>Gallery<i>↗</i></a>
+  <a data-m href="#connect" style="--i:5"><small>06</small>Contact<i>↗</i></a>
  </div>
  <div class="mmf">
   <small>Connect</small>
@@ -836,6 +837,46 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
     <ul><li>MBBS Books &amp; Anatomy</li><li>Physiology &amp; Biochemistry</li><li>Histology &amp; Rad</li><li>Question Banks</li></ul><a class="btn" href="https://ahmed-istiaq.github.io/area139/" target="_blank" rel="noopener noreferrer">Explore MediNotes</a></div>
    <div class="pc"><small>Syntheses Format</small><div class="big">Vector<br>&amp; PDF</div><p>Print-ready schematics &amp; vector illustrations.</p>
     <ul><li>Hand-drawn vector</li><li>Print-ready PDF</li><li>Clear schematics</li></ul><a class="btn g" href="https://t.me/ahmedistiaq" target="_blank" rel="noopener noreferrer">Message Me</a></div>
+  </div>
+ </section>
+
+<style>
+#anatomy-album{--r1:22px;--ease:cubic-bezier(.2,.8,.2,1)}
+#anatomy-album .aa{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1fr;gap:0;border:1px solid var(--ln);border-radius:var(--r1);overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.012))}
+#anatomy-album .aa-tx{padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:16px;justify-content:center}
+#anatomy-album .aa-tx small{font-size:12px;font-weight:500;color:var(--or2)}
+#anatomy-album .aa-tx .big{font-size:clamp(1.9rem,3vw,2.6rem);font-weight:800;line-height:1.02;color:var(--or);font-family:'Bricolage Grotesque','JetBrains Mono',sans-serif;letter-spacing:-.035em}
+#anatomy-album .aa-tx p{color:var(--mu);font-size:13px;line-height:1.7;max-width:46ch}
+#anatomy-album .aa-tags{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 8px}
+#anatomy-album .aa-tags span{padding:6px 12px;border:1px solid var(--ln);border-radius:999px;font-size:11.5px;color:#c9c2ba;background:rgba(255,255,255,.03)}
+#anatomy-album .aa-tx .btn{align-self:flex-start}
+#anatomy-album .aa-art{position:relative;min-height:300px;display:grid;place-items:center;padding:28px;background:radial-gradient(70% 70% at 70% 30%,rgba(240,89,42,.28),transparent 70%),radial-gradient(60% 60% at 20% 90%,rgba(255,138,76,.14),transparent 70%);border-left:1px solid var(--ln);overflow:hidden}
+#anatomy-album .aa-art::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.2px);background-size:20px 20px;-webkit-mask-image:radial-gradient(ellipse at center,#000 15%,transparent 72%);mask-image:radial-gradient(ellipse at center,#000 15%,transparent 72%)}
+#anatomy-album .aa-art svg{position:relative;width:100%;max-width:380px;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5));animation:aaFloat 6s ease-in-out infinite}
+#anatomy-album .aa-orb{transform-origin:150px 74px;animation:aaSpin 18s linear infinite}
+#anatomy-album .aa-feats{max-width:1000px;margin:16px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#anatomy-album .aa-f{padding:22px 24px;border:1px solid var(--ln);border-radius:var(--r1);background:rgba(255,255,255,.025);transition:transform .5s var(--ease),border-color .4s}
+#anatomy-album .aa-f:hover{transform:translateY(-5px);border-color:rgba(240,89,42,.6)}
+#anatomy-album .aa-f b{display:block;font-size:14px;margin-bottom:6px}
+#anatomy-album .aa-f span{display:block;font-size:12px;color:var(--mu);line-height:1.6}
+@keyframes aaFloat{50%{transform:translateY(-8px)}}
+@keyframes aaSpin{to{transform:rotate(360deg)}}
+@media(max-width:900px){#anatomy-album .aa{grid-template-columns:1fr}#anatomy-album .aa-art{border-left:0;border-top:1px solid var(--ln);min-height:240px}#anatomy-album .aa-feats{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#anatomy-album .aa-art svg,#anatomy-album .aa-orb{animation:none}}
+</style>
+ <section class="sec" id="anatomy-album">
+  <div class="sh"><span class="eb">Dissection videos · 3D body · VisceraX guide</span><h2 class="h" style="margin-top:18px"><span>Anatomy</span> <span class="ol">Album</span></h2><p class="mu" style="max-width:520px;margin:22px auto 0;font-size:13px">A free anatomy site that goes with the MediNote notes: watch real dissections, then explore the same structures in 3D.</p></div>
+  <div class="aa">
+   <div class="aa-tx"><small>Part of AREA_139</small><div class="big">See the<br>anatomy</div>
+    <p>Cadaver dissection and viscera demonstration videos, an interactive 3D body with notes for each structure, and the VisceraX spotting guide for abdominal and pelvic specimens.</p>
+    <div class="aa-tags"><span>Dissection videos</span><span>3D body</span><span>VisceraX PDF</span></div>
+    <a class="btn" href="https://ahmed-istiaq.github.io/Anatomy-album/" target="_blank" rel="noopener noreferrer">Open Anatomy Album</a></div>
+   <div class="aa-art"><svg viewBox="0 0 300 160" aria-hidden="true"><rect x="20" y="10" width="260" height="140" rx="14" fill="#14100d" stroke="#f0592a" stroke-opacity=".6"/><circle cx="36" cy="25" r="3" fill="#f0592a"/><circle cx="47" cy="25" r="3" fill="#ff8a4c" opacity=".7"/><circle cx="58" cy="25" r="3" fill="#f1ebe3" opacity=".4"/><g class="aa-orb" fill="none" stroke="#ff8a4c" stroke-opacity=".4"><ellipse cx="150" cy="74" rx="62" ry="24"/><ellipse cx="150" cy="74" rx="62" ry="24" transform="rotate(60 150 74)"/><ellipse cx="150" cy="74" rx="62" ry="24" transform="rotate(120 150 74)"/></g><circle cx="150" cy="74" r="22" fill="#f0592a"/><path d="M143 62l18 12-18 12z" fill="#0b0a09"/><rect x="40" y="128" width="220" height="5" rx="2.5" fill="#f1ebe3" opacity=".15"/><rect x="40" y="128" width="124" height="5" rx="2.5" fill="#f0592a"/></svg></div>
+  </div>
+  <div class="aa-feats">
+   <div class="aa-f"><b>Cadaver dissection</b><span>Step by step regional dissections, from skin to deep structures.</span></div>
+   <div class="aa-f"><b>Viscera demonstration</b><span>Isolated organs with vessels, nerves and relations shown clearly.</span></div>
+   <div class="aa-f"><b>Interactive 3D body</b><span>Tap a structure to read its notes, origin, insertion and course.</span></div>
   </div>
  </section>
 
