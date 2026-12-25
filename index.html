@@ -687,6 +687,61 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
 #about .ph .cap span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--or);box-shadow:0 0 0 0 rgba(240,89,42,.6);animation:phpulse 2.2s ease-out infinite}
 @keyframes phpulse{70%{box-shadow:0 0 0 8px rgba(240,89,42,0)}100%{box-shadow:0 0 0 0 rgba(240,89,42,0)}}
 </style>
+<style id="rsmx-css">
+.rsmx{position:relative;z-index:5;max-width:1180px;margin:0 auto;padding:clamp(80px,11vw,140px) max(20px,4vw) 0;scroll-margin-top:70px}
+.rsmx-head{text-align:center;margin-bottom:clamp(30px,5vw,56px)}
+.rsmx-eb{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);font:500 11px/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#a39a90}
+.rsmx-eb i{width:7px;height:7px;border-radius:50%;background:#f0592a;box-shadow:0 0 12px #f0592a}
+.rsmx-head h2{margin-top:18px;font:800 clamp(2.4rem,7vw,5rem)/1 "Hanken Grotesk","Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.03em;color:#f1ebe3}
+.rsmx-head h2 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px #f1ebe3}
+.rsmx-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.rsmx-c{position:relative;grid-column:span 12;padding:clamp(20px,3vw,30px);border-radius:28px;overflow:hidden;color:#f1ebe3;font:400 14.5px/1.65 "Hanken Grotesk",system-ui,sans-serif;border:1px solid rgba(255,255,255,.1);background:linear-gradient(165deg,rgba(255,255,255,.075),rgba(255,255,255,.02));backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 30px 60px -40px #000;opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.rsmx-c.in{opacity:1;transform:none}
+.rsmx-c::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(360px circle at var(--mx,50%) var(--my,-30%),rgba(240,89,42,.2),transparent 62%);opacity:0;transition:opacity .35s}
+.rsmx-c:hover{border-color:rgba(240,89,42,.45)}.rsmx-c:hover::before{opacity:1}
+.rsmx-c>*{position:relative}
+.rsmx-c h3{display:flex;align-items:center;gap:10px;margin-bottom:14px;font:700 12px/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#a39a90}
+.rsmx-c h3::before{content:'';width:18px;height:2px;border-radius:2px;background:#f0592a;box-shadow:0 0 10px #f0592a}
+.rsmx-me{grid-column:span 8}.rsmx-dl{grid-column:span 4}.rsmx-st{grid-column:span 5}.rsmx-ed{grid-column:span 7}.rsmx-ac{grid-column:span 5}.rsmx-ab{grid-column:span 7}
+.rsmx-name small{display:block;font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#a39a90;margin-bottom:12px}
+.rsmx-name b{display:block;font:800 clamp(2rem,5vw,3.6rem)/1 "Hanken Grotesk",system-ui,sans-serif;letter-spacing:-.03em}
+.rsmx-name b span{background:linear-gradient(95deg,#ff8a4c,#f0592a 55%,#ff5d8f);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(240,89,42,.35))}
+.rsmx-role{margin:12px 0 18px;font-size:1.05rem;color:#d9d0c6}
+.rsmx-meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:#a39a90;font-size:13px;margin-bottom:16px}
+.rsmx-chips{display:flex;flex-wrap:wrap;gap:8px}
+.rsmx-chips span{padding:7px 14px;border-radius:99px;border:1px solid rgba(240,89,42,.4);background:rgba(240,89,42,.1);font:600 12px/1 "JetBrains Mono",monospace;box-shadow:0 0 18px -6px rgba(240,89,42,.6)}
+.rsmx-dl{display:flex;flex-direction:column;gap:14px;align-items:stretch;background:linear-gradient(165deg,rgba(240,89,42,.16),rgba(255,255,255,.03))}
+.rsmx-prev{display:block;aspect-ratio:910/1287;max-height:210px;margin:0 auto;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 26px 50px -18px rgba(240,89,42,.55);rotate:-3deg;transition:rotate .4s cubic-bezier(.2,.8,.2,1),scale .4s}
+.rsmx-dl:hover .rsmx-prev{rotate:0deg;scale:1.04}
+.rsmx-prev img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.rsmx-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:99px;font:700 13px/1 "Hanken Grotesk",system-ui,sans-serif;color:#f1ebe3;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);transition:transform .25s,background .25s,box-shadow .25s,border-color .25s;cursor:pointer}
+.rsmx-btn:hover{transform:translateY(-2px);border-color:#f0592a;background:rgba(240,89,42,.14)}
+.rsmx-btn.p{background:#f0592a;border-color:#f0592a;color:#0b0a09;box-shadow:0 14px 34px -10px rgba(240,89,42,.8)}
+.rsmx-btn.p:hover{background:#ff8a4c;box-shadow:0 18px 44px -8px rgba(255,138,76,.85)}
+.rsmx-btn svg{width:16px;height:16px}
+.rsmx-file{text-align:center;color:#a39a90;font:500 11px/1.4 "JetBrains Mono",monospace}
+.rsmx-ab p{color:#d9d0c6;font-size:15.5px;max-width:60ch}
+.rsmx-st dl{display:grid;gap:14px}.rsmx-st dt{font-weight:700;margin-bottom:2px}.rsmx-st dd{color:#a39a90;font-size:13.5px}
+.rsmx-tl{list-style:none;display:grid;gap:0;padding-left:20px;border-left:1px solid rgba(255,255,255,.12)}
+.rsmx-tl li{position:relative;padding:0 0 20px 18px}.rsmx-tl li:last-child{padding-bottom:0}
+.rsmx-tl li::before{content:'';position:absolute;left:-26px;top:7px;width:11px;height:11px;border-radius:50%;background:#0b0a09;border:2px solid #f0592a;box-shadow:0 0 12px #f0592a}
+.rsmx-tl b{display:block;font-size:15.5px}.rsmx-tl span{display:block;color:#a39a90;font-size:13.5px}
+.rsmx-tl em{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:99px;font:600 11px/1.4 "JetBrains Mono",monospace;font-style:normal;background:rgba(240,89,42,.14);color:#ff8a4c}
+.rsmx-ac ul{list-style:none;display:grid;gap:12px}.rsmx-ac li{display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03)}
+.rsmx-ac li i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(240,89,42,.16);color:#ff8a4c;font-style:normal;font-size:16px}
+.rsmx-ac li b{display:block;line-height:1.3}.rsmx-ac li span{color:#a39a90;font-size:13px}
+.rsmx-apps,.rsmx-web{grid-column:span 12}
+.rsmx-mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.rsmx-mini div,.rsmx-web a{padding:16px 18px;border-radius:18px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);transition:border-color .3s,transform .3s}
+.rsmx-mini div:hover,.rsmx-web a:hover{border-color:rgba(240,89,42,.5);transform:translateY(-3px)}
+.rsmx-mini b,.rsmx-web b{display:block;margin-bottom:3px}.rsmx-mini span,.rsmx-web span{color:#a39a90;font-size:13.5px}
+.rsmx-web .rsmx-mini a{display:block}
+.rsmx-web a b::after{content:' \2197';color:#f0592a}
+@media(max-width:900px){.rsmx-me,.rsmx-dl,.rsmx-st,.rsmx-ed,.rsmx-ac,.rsmx-ab{grid-column:span 12}.rsmx-dl{flex-direction:row;align-items:center;flex-wrap:wrap}.rsmx-dl .rsmx-prev{max-height:150px;margin:0}.rsmx-dl .rsmx-acts{flex:1 1 200px;display:grid;gap:10px}}
+@media(max-width:560px){.rsmx-dl{flex-direction:column;align-items:stretch}.rsmx-dl .rsmx-prev{margin:0 auto;max-height:190px}}
+@media(prefers-reduced-motion:reduce){.rsmx-c{opacity:1;transform:none;transition:none}.rsmx-prev{transition:none}}
+</style>
+<noscript><style>.rsmx-c{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues="0.043 0.941 0.945"/><feFuncG type="table" tableValues="0.039 0.349 0.922"/><feFuncB type="table" tableValues="0.035 0.165 0.890"/></feComponentTransfer></filter></svg>
@@ -724,7 +779,7 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
 <div class="cx" id="cx" aria-hidden="true"></div><div class="sl" id="sl"></div>
 <header><div class="bar">
  <a class="logo" href="#overview" aria-label="Ahmed Istiaq"><img src="Assets/logo-mark.png" alt="Ahmed Istiaq"></a>
- <nav aria-label="Primary"><a href="https://ahmed-istiaq.github.io/" class="on">Home</a><a href="#identity-matrix">Education</a><a href="https://ahmed-istiaq.github.io/area139/">MediNote</a><a href="#anatomy-album">Anatomy Album</a><a href="#visual-diary">Gallery</a><a href="#connect">Contact</a></nav>
+ <nav aria-label="Primary"><a href="https://ahmed-istiaq.github.io/" class="on">Home</a><a href="#identity-matrix">Education</a><a href="https://ahmed-istiaq.github.io/area139/">MediNote</a><a href="#anatomy-album">Anatomy Album</a><a href="#visual-diary">Gallery</a><a href="#resume">Resume</a><a href="#connect">Contact</a></nav>
  <div class="rt"><span class="chip">RpMC-54</span><a class="chip c" href="#connect"><i class="dot"></i>Schedule Call</a><button class="chip c adm" id="admBtn" type="button" aria-haspopup="dialog" aria-label="Admin login"><svg class="a-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="t-out">Admin Login</span><span class="t-in">Admin Panel</span><i class="dot ok"></i></button><button class="hb" id="hb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><i></i><i></i></button></div>
 </div></header>
 <div class="mm" id="mm" aria-hidden="true">
@@ -735,7 +790,8 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
   <a data-m href="https://ahmed-istiaq.github.io/area139/" style="--i:2"><small>03</small>MediNote<i>↗</i></a>
   <a data-m href="#anatomy-album" style="--i:3"><small>04</small>Anatomy Album<i>↗</i></a>
   <a data-m href="#visual-diary" style="--i:4"><small>05</small>Gallery<i>↗</i></a>
-  <a data-m href="#connect" style="--i:5"><small>06</small>Contact<i>↗</i></a>
+  <a data-m href="#resume" style="--i:5"><small>06</small>Resume<i>↗</i></a>
+  <a data-m href="#connect" style="--i:6"><small>07</small>Contact<i>↗</i></a>
  </div>
  <div class="mmf">
   <small>Connect</small>
@@ -900,6 +956,36 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
 </main>
 
 <div class="band2" aria-hidden="true"><div id="tk2"></div></div>
+<section class="rsmx" id="resume" aria-labelledby="rsmx-h">
+ <div class="rsmx-head"><span class="rsmx-eb"><i></i>Curriculum vitae</span><h2 id="rsmx-h">My <em>Resume</em></h2></div>
+ <div class="rsmx-grid">
+  <article class="rsmx-c rsmx-me"><div class="rsmx-name"><small>Full-stack web &amp; Kotlin app developer</small><b>Md. Istiaq Ahmed <span>Mridul</span></b></div>
+   <p class="rsmx-role">I build web platforms and Kotlin apps for study, expense tracking, writing and property management, and I study medicine.</p>
+   <div class="rsmx-meta"><span>Bangladesh</span><span>Bangla &amp; English</span></div>
+   <div class="rsmx-chips"><span>React</span><span>Next.js</span><span>TypeScript</span><span>Kotlin</span><span>PostgreSQL</span></div></article>
+  <aside class="rsmx-c rsmx-dl"><a class="rsmx-prev" href="https://ahmed-istiaq.github.io/resume/Ahmed-Istiaq-Resume.pdf" target="_blank" rel="noopener" aria-label="Open the resume PDF"><img src="https://ahmed-istiaq.github.io/resume/cv-preview.webp" alt="Preview of Ahmed Istiaq's one-page resume" width="910" height="1287" loading="lazy"></a>
+   <div class="rsmx-acts" style="display:grid;gap:10px"><a class="rsmx-btn p" href="https://ahmed-istiaq.github.io/resume/Ahmed-Istiaq-Resume.pdf" download="Ahmed-Istiaq-Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg> Download CV</a><a class="rsmx-btn" href="https://ahmed-istiaq.github.io/resume/Ahmed-Istiaq-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> View online</a><span class="rsmx-file">PDF &middot; 1 page &middot; A4 &middot; 29 KB</span></div></aside>
+  <article class="rsmx-c rsmx-ab"><h3>About me</h3><p>Developer who builds web platforms and Kotlin apps for study, expense tracking, writing and property management. Also a medical student, bringing subject knowledge to health and education products.</p></article>
+  <article class="rsmx-c rsmx-st"><h3>Tech stack</h3><dl><div><dt>Languages</dt><dd>TypeScript, JavaScript, Kotlin, SQL, HTML, CSS</dd></div><div><dt>Web &amp; database</dt><dd>React, Next.js, PostgreSQL</dd></div><div><dt>Video editing</dt><dd>CapCut</dd></div></dl></article>
+  <article class="rsmx-c rsmx-ed"><h3>Education</h3><ul class="rsmx-tl">
+    <li><b>MBBS, 2nd year</b><span>Rangpur Medical College &middot; expected 2030</span></li>
+    <li><b>HSC (Science), 2024</b><span>Notre Dame College, Dhaka</span><em>GPA 5.00 / 5.00</em></li>
+    <li><b>SSC, 2022</b><span>BIAM Model School &amp; College</span><em>GPA 5.00 / 5.00</em></li></ul></article>
+  <article class="rsmx-c rsmx-ac"><h3>Achievements</h3><ul>
+    <li><i aria-hidden="true">&#9733;</i><div><b>Physics Olympiad</b><span>Champion</span></div></li>
+    <li><i aria-hidden="true">&#9733;</i><div><b>Biology Olympiad</b><span>Champion</span></div></li>
+    <li><i aria-hidden="true">&#9733;</i><div><b>BUET Civil Engineering</b><span>Earned admission, 2024&ndash;25</span></div></li></ul></article>
+  <article class="rsmx-c rsmx-apps"><h3>Kotlin apps</h3><div class="rsmx-mini">
+    <div><b>Infinite Write</b><span>Mobile word processor with PDF or image export and AI assistance.</span></div>
+    <div><b>Rose Mansion</b><span>Rent tracking, receipts, dues and complaints for landlords and tenants.</span></div>
+    <div><b>Viva Lab</b><span>Acts as a viva examiner based on an uploaded image or PDF.</span></div>
+    <div><b>Cash Lane</b><span>Expense tracker that makes monthly accounting easier.</span></div></div></article>
+  <article class="rsmx-c rsmx-web"><h3>Web projects</h3><div class="rsmx-mini">
+    <a href="https://ahmed-istiaq.github.io/ahmeds_portfolio/"><b>Portfolio Website</b><span>Responsive personal site with education, projects and a photo gallery.</span></a>
+    <a href="https://ahmed-istiaq.github.io/Anatomy-album/"><b>Anatomy Album</b><span>Interactive 3D human body atlas with viscera and cadaver dissection videos.</span></a>
+    <a href="https://ahmed-istiaq.github.io/area139/"><b>MediNote (Area 139)</b><span>Free MBBS study resources, with notes and question banks organised by discipline.</span></a></div></article>
+ </div>
+</section>
 <footer id="connect">
  <h2 class="h"><span>Let's</span> <span>Connect</span></h2>
  <a class="mail" href="https://t.me/ahmedistiaq" target="_blank" rel="noopener noreferrer">@ahmedistiaq</a>
@@ -1721,5 +1807,9 @@ if(LIVE){
  }
 })();
 </script>
+<script id="rsmx-js">(function(){var s=document.getElementById('resume');if(!s)return;var cs=s.querySelectorAll('.rsmx-c');
+cs.forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')})});
+if(!('IntersectionObserver' in window)){cs.forEach(function(c){c.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=[].indexOf.call(cs,e.target);e.target.style.transitionDelay=(i%3)*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});cs.forEach(function(c){io.observe(c)})})();</script>
 </body>
 </html>
