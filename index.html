@@ -297,6 +297,7 @@ background:radial-gradient(70% 45% at 50% 105%,rgba(240,89,42,.28),transparent 7
 footer{text-align:center;padding:120px 24px 40px;background:radial-gradient(60% 50% at 50% 40%,rgba(240,89,42,.17),transparent 70%)}
 footer h2{font-size:clamp(2.4rem,9.4vw,8.5rem);margin-bottom:34px}
 footer h2 span{display:block}
+footer .sh{margin-bottom:34px}footer .sh h2{margin-bottom:0}
 .mail{font-size:clamp(1rem,2vw,1.4rem);font-weight:800;color:var(--or);border-bottom:2px solid transparent;transition:.2s}.mail:hover{border-color:var(--or)}
 .ft{display:flex;justify-content:center;gap:90px;margin:54px 0;flex-wrap:wrap}
 .ft small{display:block;font-size:10px;letter-spacing:.2em;color:var(--mu);text-transform:uppercase;margin-bottom:10px}
@@ -645,7 +646,7 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
 /* ===== UI v2 · only Educational Foundations + Join MediNote ===== */
 #identity-matrix,#join-medinote{--r1:22px;--ease:cubic-bezier(.2,.8,.2,1)}
 #identity-matrix .num,#join-medinote .pc .big,#identity-matrix .wk h3{font-family:'Bricolage Grotesque','JetBrains Mono',sans-serif;font-variation-settings:'wdth' 88,'opsz' 96;letter-spacing:-.035em}
-#identity-matrix .sh .eb{display:inline-block;padding:7px 16px;border:1px solid var(--ln);border-radius:999px;background:rgba(255,255,255,.045);letter-spacing:.1em;text-transform:none;font-size:11px}
+#identity-matrix .sh .eb,#connect .sh .eb{display:inline-block;padding:7px 16px;border:1px solid var(--ln);border-radius:999px;background:rgba(255,255,255,.045);letter-spacing:.1em;text-transform:none;font-size:11px}
 /* spotlight surfaces */
 #identity-matrix .sp,#join-medinote .sp{position:relative;isolation:isolate}
 #identity-matrix .sp::before,#join-medinote .sp::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--sx,50%) var(--sy,50%),rgba(240,89,42,.17),transparent 60%)}
@@ -973,7 +974,7 @@ html.ld{overflow:hidden}html.ld .rv{animation-play-state:paused}
  </div>
 </section>
 <footer id="connect">
- <h2 class="h"><span>Let's</span> <span>Connect</span></h2>
+ <div class="sh"><span class="eb">Say hello · Rangpur / Bogura, BD</span><h2 class="h" style="margin-top:18px"><span>Let's</span> <span class="ol">Connect</span></h2></div>
  <a class="mail" href="https://t.me/ahmedistiaq" target="_blank" rel="noopener noreferrer">@ahmedistiaq</a>
  <div class="ft">
   <div><small>Location</small>Rangpur / Bogura, BD</div>
